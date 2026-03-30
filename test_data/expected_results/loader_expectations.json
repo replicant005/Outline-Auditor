@@ -1,0 +1,57 @@
+{
+  "outline1.pdf": {
+    "must_contain_sections": [
+      "Course Description",
+      "Course Learning Outcomes",
+      "Evaluation Criteria",
+      "Learning Plan"
+    ],
+    "must_contain_keywords": [
+      "Assignment",
+      "Quiz",
+      "Class Exercise",
+      "Total",
+      "Weighting"
+    ],
+    "min_pages": 15,
+    "required_metadata": [
+      "source_type",
+      "page_count",
+      "extracted_at"
+    ],
+    "page_numbering_expected": true
+  },
+
+  "outline1.docx": {
+    "must_contain_sections": [
+      "Course Description",
+      "Learning Outcomes"
+    ],
+    "must_contain_keywords": [
+      "Assignment",
+      "Quiz"
+    ],
+    "min_pages": 1,
+    "required_metadata": [
+      "source_type",
+      "page_count",
+      "extracted_at"
+    ],
+    "page_numbering_expected": false
+  },
+
+  "outline1.html": {
+    "must_contain_sections": [
+      "Course Description",
+      "Evaluation Plan"
+    ],
+    "must_contain_keywords": [],
+    "min_pages": 1,
+    "required_metadata": [
+      "source_type",
+      "page_count",
+      "extracted_at"
+    ],
+    "page_numbering_expected": false
+  }
+}
